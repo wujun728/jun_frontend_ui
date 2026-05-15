@@ -14,6 +14,9 @@ import {
   DatePickerProps,
   CheckboxProps,
   RadioProps,
+  ElSelectV2,
+  ElInputTag,
+  ElAutocomplete,
 } from 'element-plus'
 import { Ref, ComponentPublicInstance } from 'vue'
 
@@ -72,6 +75,9 @@ type ConfigMap = {
   datepicker: Partial<DatePickerProps>
   checkBox: Partial<CheckboxProps>
   radio: Partial<RadioProps>
+  selectV2: Partial<InstanceType<typeof ElSelectV2>['$props']>
+  inputTag: Partial<InstanceType<typeof ElInputTag>['$props']>
+  autocomplete: Partial<InstanceType<typeof ElAutocomplete>['$props']>
 }
 
 // 定义通用的表单项接口
@@ -93,7 +99,9 @@ export type FormItem =
   | FormItemTool<'textarea'>
   | FormItemTool<'tree'>
   | FormItemTool<'treeSelect'>
-
+  | FormItemTool<'selectV2'>
+  | FormItemTool<'inputTag'>
+  | FormItemTool<'autocomplete'>
 export type FormItems = FormItem[]
 
 // 定义表单数据类型

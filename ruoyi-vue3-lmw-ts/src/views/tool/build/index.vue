@@ -91,6 +91,7 @@ const formConfig: BaseFormProps = {
       type: 'tree',
       options: [
         {
+          value: '1',
           label: 'Level one 1',
           children: [
             {

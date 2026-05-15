@@ -124,7 +124,7 @@ async function handleImportTable() {
     return
   }
   importLoading.value = true
-  const [res] = await to(importTable({ tables: tableNames }))
+  const [res] = await to(importTable({ tables: tableNames, tplWebType: 'lmw' }))
   if (res) {
     proxy.$modal.msgSuccess(res.msg)
     if (res.code === 200) {
